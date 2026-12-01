@@ -1,5 +1,3 @@
-<!-- Replace YOUR_USERNAME everywhere (Ctrl+H) and YOUR_LINKEDIN with your LinkedIn slug -->
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=M.G%20Sai%20Srinivas&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevOps%20%7C%20Cloud%20%7C%20Automation&descAlignY=58&descSize=18" width="100%"/>
 
 <p align="center">
@@ -11,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Hyderabad,%20India-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS"/>
+  <img src="https://komarev.com/ghpvc/?username=saisrinivas02&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS"/>
 </p>
 
 ---
@@ -57,21 +55,21 @@ status:
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [**project-one**](https://github.com/YOUR_USERNAME/project-one) | End-to-end CI/CD: build → test → scan → push to registry → deploy | GitHub Actions · Docker · Azure |
-| [**project-two**](https://github.com/YOUR_USERNAME/project-two) | Multi-env infra (dev/stage/prod) with remote state & modules | Terraform · Azure |
-| [**project-three**](https://github.com/YOUR_USERNAME/project-three) | App deployed on Kubernetes with monitoring dashboards | K8s · Helm · Prometheus · Grafana |
+| [**project-one**](https://github.com/saisrinivas02/project-one) | End-to-end CI/CD: build → test → scan → push to registry → deploy | GitHub Actions · Docker · Azure |
+| [**project-two**](https://github.com/saisrinivas02/project-two) | Multi-env infra (dev/stage/prod) with remote state & modules | Terraform · Azure |
+| [**project-three**](https://github.com/saisrinivas02/project-three) | App deployed on Kubernetes with monitoring dashboards | K8s · Helm · Prometheus · Grafana |
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saisrinivas02&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://streak-stats.demolab.com?user=saisrinivas02&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saisrinivas02&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
 </p>
 
 ---
@@ -79,9 +77,9 @@ status:
 ### 🐍 Contribution pipeline
 <!-- Generated daily by .github/workflows/snake.yml in this repo -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saisrinivas02/saisrinivas02/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saisrinivas02/saisrinivas02/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/saisrinivas02/saisrinivas02/output/github-snake.svg" />
 </picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
