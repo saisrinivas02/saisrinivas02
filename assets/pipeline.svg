@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200">
+  <defs>
+    <filter id="gl" x="-30%" y="-80%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lg" filterUnits="userSpaceOnUse" x="0" y="80" width="1200" height="40"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".25"/></pattern>
+  </defs>
+  <style>
+    .st { font: 900 19px 'Courier New', monospace; fill: #ffffff; }
+    .sm { font: 700 14px 'Courier New', monospace; }
+    .ck { font: 900 20px sans-serif; fill: #39ff14; }
+    .hd { font: 900 18px 'Courier New', monospace; fill: #ff2bd6; letter-spacing: 4px; }
+    .ok { font: 900 18px 'Courier New', monospace; fill: #39ff14; letter-spacing: 3px; animation: blink 1s steps(1) infinite; }
+    .flow { stroke-dasharray: 10 8; animation: dash .5s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -18 } }
+    @keyframes blink { 0%,60% { opacity:1 } 61%,100% { opacity:.2 } }
+        @keyframes s0 { 0%,0.00% { fill-opacity:.08; stroke-width:2 } 1.00%,10.00% { fill-opacity:.55; stroke-width:5 } 14.00%,100% { fill-opacity:.18; stroke-width:3 } }
+    @keyframes k0 { 0%,10.00% { opacity:0 } 11.00%,100% { opacity:1 } }
+    @keyframes s1 { 0%,16.67% { fill-opacity:.08; stroke-width:2 } 17.67%,26.67% { fill-opacity:.55; stroke-width:5 } 30.67%,100% { fill-opacity:.18; stroke-width:3 } }
+    @keyframes k1 { 0%,26.67% { opacity:0 } 27.67%,100% { opacity:1 } }
+    @keyframes s2 { 0%,33.33% { fill-opacity:.08; stroke-width:2 } 34.33%,43.33% { fill-opacity:.55; stroke-width:5 } 47.33%,100% { fill-opacity:.18; stroke-width:3 } }
+    @keyframes k2 { 0%,43.33% { opacity:0 } 44.33%,100% { opacity:1 } }
+    @keyframes s3 { 0%,50.00% { fill-opacity:.08; stroke-width:2 } 51.00%,60.00% { fill-opacity:.55; stroke-width:5 } 64.00%,100% { fill-opacity:.18; stroke-width:3 } }
+    @keyframes k3 { 0%,60.00% { opacity:0 } 61.00%,100% { opacity:1 } }
+    @keyframes s4 { 0%,66.67% { fill-opacity:.08; stroke-width:2 } 67.67%,76.67% { fill-opacity:.55; stroke-width:5 } 80.67%,100% { fill-opacity:.18; stroke-width:3 } }
+    @keyframes k4 { 0%,76.67% { opacity:0 } 77.67%,100% { opacity:1 } }
+    @keyframes s5 { 0%,83.33% { fill-opacity:.08; stroke-width:2 } 84.33%,93.33% { fill-opacity:.55; stroke-width:5 } 97.33%,100% { fill-opacity:.18; stroke-width:3 } }
+    @keyframes k5 { 0%,93.33% { opacity:0 } 94.33%,100% { opacity:1 } }
+  </style>
+  <rect width="1200" height="200" rx="0" fill="#07000f"/>
+  <text class="hd" x="40" y="38" filter="url(#gl)">CI/CD PIPELINE // LIVE</text>
+  <text class="ok" x="1160" y="38" text-anchor="end" filter="url(#gl)">● ALL CHECKS PASSING</text>
+    <rect x="40.0" y="60" width="150" height="78" rx="0" fill="#ff00e6" stroke="#ff00e6" style="animation:s0 14.399999999999999s infinite" filter="url(#gl)"/>
+  <text class="st" x="115.0" y="95" text-anchor="middle">COMMIT</text>
+  <text class="sm" x="115.0" y="120" text-anchor="middle" fill="#ff00e6">git push</text>
+  <text class="ck" x="176.0" y="80" text-anchor="middle" style="animation:k0 14.399999999999999s infinite">✔</text>
+  <rect x="234.0" y="60" width="150" height="78" rx="0" fill="#00f0ff" stroke="#00f0ff" style="animation:s1 14.399999999999999s infinite" filter="url(#gl)"/>
+  <text class="st" x="309.0" y="95" text-anchor="middle">LINT+TEST</text>
+  <text class="sm" x="309.0" y="120" text-anchor="middle" fill="#00f0ff">pytest</text>
+  <text class="ck" x="370.0" y="80" text-anchor="middle" style="animation:k1 14.399999999999999s infinite">✔</text>
+  <rect x="428.0" y="60" width="150" height="78" rx="0" fill="#39ff14" stroke="#39ff14" style="animation:s2 14.399999999999999s infinite" filter="url(#gl)"/>
+  <text class="st" x="503.0" y="95" text-anchor="middle">BUILD</text>
+  <text class="sm" x="503.0" y="120" text-anchor="middle" fill="#39ff14">docker</text>
+  <text class="ck" x="564.0" y="80" text-anchor="middle" style="animation:k2 14.399999999999999s infinite">✔</text>
+  <rect x="622.0" y="60" width="150" height="78" rx="0" fill="#fcee0a" stroke="#fcee0a" style="animation:s3 14.399999999999999s infinite" filter="url(#gl)"/>
+  <text class="st" x="697.0" y="95" text-anchor="middle">SCAN</text>
+  <text class="sm" x="697.0" y="120" text-anchor="middle" fill="#fcee0a">trivy</text>
+  <text class="ck" x="758.0" y="80" text-anchor="middle" style="animation:k3 14.399999999999999s infinite">✔</text>
+  <rect x="816.0" y="60" width="150" height="78" rx="0" fill="#fcee0a" stroke="#fcee0a" style="animation:s4 14.399999999999999s infinite" filter="url(#gl)"/>
+  <text class="st" x="891.0" y="95" text-anchor="middle">PUSH</text>
+  <text class="sm" x="891.0" y="120" text-anchor="middle" fill="#fcee0a">ghcr</text>
+  <text class="ck" x="952.0" y="80" text-anchor="middle" style="animation:k4 14.399999999999999s infinite">✔</text>
+  <rect x="1010.0" y="60" width="150" height="78" rx="0" fill="#ff00e6" stroke="#ff00e6" style="animation:s5 14.399999999999999s infinite" filter="url(#gl)"/>
+  <text class="st" x="1085.0" y="95" text-anchor="middle">DEPLOY</text>
+  <text class="sm" x="1085.0" y="120" text-anchor="middle" fill="#ff00e6">azure</text>
+  <text class="ck" x="1146.0" y="80" text-anchor="middle" style="animation:k5 14.399999999999999s infinite">✔</text>
+  <line class="flow" x1="194.0" y1="99" x2="230.0" y2="99" stroke="#00f0ff" stroke-width="4" filter="url(#lg)"/>
+  <line class="flow" x1="388.0" y1="99" x2="424.0" y2="99" stroke="#00f0ff" stroke-width="4" filter="url(#lg)"/>
+  <line class="flow" x1="582.0" y1="99" x2="618.0" y2="99" stroke="#00f0ff" stroke-width="4" filter="url(#lg)"/>
+  <line class="flow" x1="776.0" y1="99" x2="812.0" y2="99" stroke="#00f0ff" stroke-width="4" filter="url(#lg)"/>
+  <line class="flow" x1="970.0" y1="99" x2="1006.0" y2="99" stroke="#00f0ff" stroke-width="4" filter="url(#lg)"/>
+  <circle r="9" fill="#ffffff" filter="url(#gl)">
+    <animateMotion dur="14.399999999999999s" repeatCount="indefinite" path="M115.0,99 L1085.0,99"/>
+  </circle>
+  <text class="sm" x="600" y="180" text-anchor="middle" fill="#8a7dff">commit → test → build → scan → push → deploy  ·  every push, automatically</text>
+  <rect width="1200" height="200" fill="url(#scan)"/>
+  <rect x="2" y="2" width="1196" height="196" rx="0" fill="none" stroke="#ff00e6" stroke-width="3" filter="url(#gl)"/>
+</svg>

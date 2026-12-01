@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 416" width="1000" height="416">
+  <defs>
+    <filter id="sg" x="-10%" y="-60%" width="120%" height="220%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="fg" x="-5%" y="-5%" width="110%" height="110%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff00e6"/><stop offset="1" stop-color="#00f0ff"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".3"/></pattern>
+  </defs>
+  <style>
+    text { font: 700 19px 'Courier New', monospace; }
+    .cmd { fill: #39ff14; font-size: 21px; }
+    .kv { fill: #e8e8ff; opacity: 0; }
+    .ok { fill: #39ff14; opacity: 0; }
+    .key { fill: #ff2bd6; }
+    .ok .key { fill: #39ff14; }
+    .bar { font: 700 14px 'Courier New', monospace; fill: #00f0ff; }
+    .cur { animation: blink .7s steps(1) infinite; }
+    .scan { animation: roll .5s linear infinite; }
+    @keyframes blink { 0%,50% { opacity:1 } 51%,100% { opacity:0 } }
+    @keyframes roll { from { transform: translateY(0) } to { transform: translateY(4px) } }
+        @keyframes l0 { 0%,2.86% { width:0 } 15.71% { width:520px } 92% { width:520px } 96%,100% { width:0 } }
+    #c0 { animation: l0 14.0s steps(31) infinite; }
+    @keyframes l1 { 0%,18.57% { opacity:0; transform:translateX(-12px) } 19.37% { opacity:1; transform:translateX(0) } 92% { opacity:1 } 96%,100% { opacity:0 } }
+    @keyframes l2 { 0%,21.79% { opacity:0; transform:translateX(-12px) } 22.59% { opacity:1; transform:translateX(0) } 92% { opacity:1 } 96%,100% { opacity:0 } }
+    @keyframes l3 { 0%,25.00% { opacity:0; transform:translateX(-12px) } 25.80% { opacity:1; transform:translateX(0) } 92% { opacity:1 } 96%,100% { opacity:0 } }
+    @keyframes l4 { 0%,28.21% { opacity:0; transform:translateX(-12px) } 29.01% { opacity:1; transform:translateX(0) } 92% { opacity:1 } 96%,100% { opacity:0 } }
+    @keyframes l5 { 0%,31.43% { opacity:0; transform:translateX(-12px) } 32.23% { opacity:1; transform:translateX(0) } 92% { opacity:1 } 96%,100% { opacity:0 } }
+    @keyframes l6 { 0%,34.64% { opacity:0; transform:translateX(-12px) } 35.44% { opacity:1; transform:translateX(0) } 92% { opacity:1 } 96%,100% { opacity:0 } }
+    @keyframes l7 { 0%,37.86% { opacity:0; transform:translateX(-12px) } 38.66% { opacity:1; transform:translateX(0) } 92% { opacity:1 } 96%,100% { opacity:0 } }
+    @keyframes l8 { 0%,41.07% { opacity:0; transform:translateX(-12px) } 41.87% { opacity:1; transform:translateX(0) } 92% { opacity:1 } 96%,100% { opacity:0 } }
+    @keyframes l9 { 0%,44.29% { opacity:0; transform:translateX(-12px) } 45.09% { opacity:1; transform:translateX(0) } 92% { opacity:1 } 96%,100% { opacity:0 } }
+  </style>
+  <rect x="6" y="6" width="988" height="404" rx="0" fill="#07000f"/>
+  <rect x="6" y="6" width="988" height="40" rx="0" fill="#14002a"/>
+  <rect x="6" y="32" width="988" height="14" fill="#14002a"/>
+  <circle cx="34" cy="26" r="7" fill="#ff2b6a"/><circle cx="58" cy="26" r="7" fill="#fcee0a"/><circle cx="82" cy="26" r="7" fill="#39ff14"/>
+  <text class="bar" x="500" y="31" text-anchor="middle">sai@devops-lab: ~ </text>
+    <clipPath id="cp0"><rect id="c0" x="40" y="68" width="0" height="32"/></clipPath>
+  <text class="cmd" x="40" y="92" clip-path="url(#cp0)" filter="url(#sg)">$ kubectl describe engineer sai</text>
+  <text class="kv" x="40" y="136" style="animation:l1 14.0s infinite" filter="url(#sg)"><tspan class="key">Name:</tspan><tspan>&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;M.G&#160;Sai&#160;Srinivas</tspan></text>
+  <text class="kv" x="40" y="166" style="animation:l2 14.0s infinite" filter="url(#sg)"><tspan class="key">Namespace:</tspan><tspan>&#160;&#160;&#160;&#160;&#160;&#160;&#160;hyderabad-india</tspan></text>
+  <text class="kv" x="40" y="196" style="animation:l3 14.0s infinite" filter="url(#sg)"><tspan class="key">Role:</tspan><tspan>&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;DevOps&#160;Engineer</tspan></text>
+  <text class="kv" x="40" y="226" style="animation:l4 14.0s infinite" filter="url(#sg)"><tspan class="key">Pipelines:</tspan><tspan>&#160;&#160;&#160;&#160;&#160;&#160;&#160;GitHub&#160;Actions,&#160;Jenkins</tspan></text>
+  <text class="kv" x="40" y="256" style="animation:l5 14.0s infinite" filter="url(#sg)"><tspan class="key">IaC:</tspan><tspan>&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Terraform</tspan></text>
+  <text class="kv" x="40" y="286" style="animation:l6 14.0s infinite" filter="url(#sg)"><tspan class="key">Cloud:</tspan><tspan>&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Azure,&#160;AWS</tspan></text>
+  <text class="kv" x="40" y="316" style="animation:l7 14.0s infinite" filter="url(#sg)"><tspan class="key">Artifacts:</tspan><tspan>&#160;&#160;&#160;&#160;&#160;&#160;&#160;JFrog&#160;Artifactory,&#160;GHCR</tspan></text>
+  <text class="kv" x="40" y="346" style="animation:l8 14.0s infinite" filter="url(#sg)"><tspan class="key">Learning:</tspan><tspan>&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Kubernetes,&#160;Observability,&#160;Platform&#160;Eng</tspan></text>
+  <text class="ok" x="40" y="376" style="animation:l9 14.0s infinite" filter="url(#sg)"><tspan class="key">Status:</tspan><tspan>&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Running&#160;✔&#160;&#160;&#160;Restarts:&#160;0&#160;(mostly)</tspan></text>
+  <rect class="cur" x="40" y="382" width="12" height="20" fill="#39ff14" filter="url(#sg)"/>
+  <rect class="scan" x="6" y="2" width="988" height="408" fill="url(#scan)"/>
+  <rect x="6" y="6" width="988" height="404" rx="0" fill="none" stroke="url(#bd)" stroke-width="3" filter="url(#fg)"/>
+</svg>
