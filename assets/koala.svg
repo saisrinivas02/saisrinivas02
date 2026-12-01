@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#2b0657"/><stop offset=".55" stop-color="#12022a"/><stop offset="1" stop-color="#05010c"/>
+    </radialGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8d86b8"/><stop offset="1" stop-color="#5a5385"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f0ff"/><stop offset=".5" stop-color="#ff00e6"/><stop offset="1" stop-color="#00f0ff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.5 0;0.5 0;-0.5 0" dur="3s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff00e6"/><stop offset=".5" stop-color="#00f0ff"/><stop offset="1" stop-color="#fcee0a"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b1"/><feGaussianBlur stdDeviation="14" result="b2"/>
+      <feMerge><feMergeNode in="b2"/><feMergeNode in="b1"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sg" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="circle"><circle cx="256" cy="256" r="250"/></clipPath>
+    <clipPath id="visorclip"><rect x="148" y="226" width="216" height="46" rx="10"/></clipPath>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".28"/></pattern>
+  </defs>
+  <style>
+    .grid { animation: drive 1.4s linear infinite; }
+    .scanline { animation: sweep 2.2s ease-in-out infinite; }
+    .blink { animation: blink 1s steps(1) infinite; }
+    .ant { animation: pulse 1.1s ease-in-out infinite; }
+    .flick { animation: flick 4s infinite; }
+    @keyframes drive { from { transform: translateY(0) } to { transform: translateY(24px) } }
+    @keyframes sweep { 0%,100% { transform: translateX(-80px) } 50% { transform: translateX(190px) } }
+    @keyframes blink { 0%,50% { opacity: 1 } 51%,100% { opacity: .15 } }
+    @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .3 } }
+    @keyframes flick { 0%,30%,32%,70%,72%,100% { opacity: 1 } 31%,71% { opacity: .3 } }
+  </style>
+
+  <g clip-path="url(#circle)">
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <!-- floor grid -->
+    <g class="grid" stroke="#ff00e6" stroke-width="1.5" opacity=".45">
+      <line x1="0" y1="392" x2="512" y2="392"/><line x1="0" y1="416" x2="512" y2="416"/>
+      <line x1="0" y1="440" x2="512" y2="440"/><line x1="0" y1="464" x2="512" y2="464"/>
+      <line x1="0" y1="488" x2="512" y2="488"/><line x1="0" y1="512" x2="512" y2="512"/>
+    </g>
+    <g stroke="#00f0ff" stroke-width="1.5" opacity=".35">
+      <line x1="256" y1="380" x2="256" y2="512"/><line x1="216" y1="380" x2="120" y2="512"/>
+      <line x1="296" y1="380" x2="392" y2="512"/><line x1="176" y1="380" x2="-20" y2="512"/>
+      <line x1="336" y1="380" x2="532" y2="512"/>
+    </g>
+
+    <!-- body / hoodie -->
+    <path d="M110 512 C 120 410, 180 372, 256 372 C 332 372, 392 410, 402 512 Z" fill="#14082c" stroke="#ff00e6" stroke-width="3" filter="url(#sg)"/>
+    <path d="M206 380 L256 430 L306 380" fill="none" stroke="#00f0ff" stroke-width="3" filter="url(#sg)"/>
+    <text x="256" y="480" text-anchor="middle" font-family="Courier New, monospace" font-weight="900" font-size="22" fill="#fcee0a" filter="url(#sg)">&gt;_ OPS</text>
+
+    <!-- ears -->
+    <g>
+      <circle cx="140" cy="168" r="78" fill="url(#fur)"/>
+      <circle cx="372" cy="168" r="78" fill="url(#fur)"/>
+      <circle cx="146" cy="174" r="48" fill="#ff00e6" opacity=".9" filter="url(#sg)"/>
+      <circle cx="366" cy="174" r="48" fill="#ff00e6" opacity=".9" filter="url(#sg)"/>
+      <circle cx="146" cy="174" r="30" fill="#2b0657"/>
+      <circle cx="366" cy="174" r="30" fill="#2b0657"/>
+      <!-- ear fluff -->
+      <path d="M112 150 l12 10 M108 176 l14 4 M118 200 l12 -6" stroke="#d8d2ff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M400 150 l-12 10 M404 176 l-14 4 M394 200 l-12 -6" stroke="#d8d2ff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- antenna -->
+    <line x1="300" y1="138" x2="330" y2="70" stroke="#8d86b8" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="332" cy="64" r="20" fill="#fcee0a" opacity=".25" class="ant"/><circle class="ant" cx="332" cy="64" r="9" fill="#fcee0a" filter="url(#sg)"/>
+
+    <!-- head -->
+    <ellipse cx="256" cy="262" rx="132" ry="122" fill="url(#fur)"/>
+    <ellipse cx="256" cy="300" rx="92" ry="70" fill="#a9a3d4" opacity=".55"/>
+
+    <!-- headset band -->
+    <path d="M128 250 C 128 160, 384 160, 384 250" fill="none" stroke="#1b0b38" stroke-width="10"/>
+    <rect x="114" y="226" width="30" height="50" rx="8" fill="#1b0b38" stroke="#00f0ff" stroke-width="2.5" filter="url(#sg)"/>
+    <rect x="368" y="226" width="30" height="50" rx="8" fill="#1b0b38" stroke="#00f0ff" stroke-width="2.5" filter="url(#sg)"/>
+    <circle class="blink" cx="129" cy="251" r="4" fill="#39ff14"/>
+
+    <!-- visor -->
+    <rect x="148" y="226" width="216" height="46" rx="10" fill="#05010c"/>
+    <rect x="148" y="226" width="216" height="46" rx="10" fill="url(#visor)" opacity=".35"/>
+    <g clip-path="url(#visorclip)">
+      <g class="flick" fill="#00f0ff" filter="url(#sg)">
+        <!-- eyes as HUD glyphs -->
+        <rect x="190" y="240" width="34" height="8" rx="4"/>
+        <rect x="288" y="240" width="34" height="8" rx="4"/>
+      </g>
+      <text x="256" y="265" text-anchor="middle" font-family="Courier New, monospace" font-weight="700" font-size="10" fill="#fcee0a" letter-spacing="2">BUILD ✔ SCAN ✔ DEPLOY</text>
+      <rect class="scanline" x="160" y="226" width="40" height="46" fill="#ffffff" opacity=".25"/>
+    </g>
+    <rect x="148" y="226" width="216" height="46" rx="10" fill="none" stroke="url(#visor)" stroke-width="4" filter="url(#glow)"/>
+
+    <!-- nose + mouth -->
+    <path d="M226 290 C 226 276, 286 276, 286 290 L 286 322 C 286 344, 226 344, 226 322 Z" fill="#1a1030"/>
+    <ellipse cx="244" cy="296" rx="9" ry="5" fill="#ffffff" opacity=".35"/>
+    <path d="M238 352 Q256 366 274 352" fill="none" stroke="#1a1030" stroke-width="5" stroke-linecap="round"/>
+    <!-- cheek neon marks -->
+    <path d="M160 300 l22 0 M164 312 l16 0" stroke="#ff00e6" stroke-width="4" stroke-linecap="round" filter="url(#sg)"/>
+    <path d="M352 300 l-22 0 M348 312 l-16 0" stroke="#00f0ff" stroke-width="4" stroke-linecap="round" filter="url(#sg)"/>
+
+    <rect width="512" height="512" fill="url(#scan)"/>
+  </g>
+  <circle cx="256" cy="256" r="250" fill="none" stroke="url(#ring)" stroke-width="8" filter="url(#glow)"/>
+</svg>
