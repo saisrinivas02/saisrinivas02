@@ -55,9 +55,9 @@ status:
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [**project-one**](https://github.com/saisrinivas02/project-one) | End-to-end CI/CD: build → test → scan → push to registry → deploy | GitHub Actions · Docker · Azure |
-| [**project-two**](https://github.com/saisrinivas02/project-two) | Multi-env infra (dev/stage/prod) with remote state & modules | Terraform · Azure |
-| [**project-three**](https://github.com/saisrinivas02/project-three) | App deployed on Kubernetes with monitoring dashboards | K8s · Helm · Prometheus · Grafana |
+| [**cicd-pipeline-azure**](https://github.com/saisrinivas02/cicd-pipeline-azure) | Full pipeline: lint → test → Docker build → smoke test → Trivy scan → push to GHCR → deploy to Azure (OIDC) | GitHub Actions · Docker · Trivy · Azure |
+| [**terraform-azure-infra**](https://github.com/saisrinivas02/terraform-azure-infra) | Reusable modules, separate dev/prod state, CI with fmt/validate/TFLint/Checkov | Terraform · Azure · Checkov |
+| [**k8s-deploy-monitoring**](https://github.com/saisrinivas02/k8s-deploy-monitoring) | Hardened K8s manifests with Kustomize overlays, HPA, PDB, Prometheus alerts & Grafana dashboard; CI deploys to kind | Kubernetes · Prometheus · Grafana |
 
 ---
 
